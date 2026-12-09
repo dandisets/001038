@@ -45,7 +45,7 @@ citation: Azcorra, Maite; Gaertner, Zachary; Davidson, Connor; He, Qianzi; Kim, 
   Nagappan, Shivathmihai; Hayes, Cooper K.; Ramakrishnan, Charu; Fenno, Lief; Kim,
   Yoon Seok; Deisseroth, Karl; Longnecker, Richard; Awatramani, Rajeshwar; Dombeck,
   Daniel A. (2026) Unique functional responses differentially map onto genetic subtypes
-  of dopamine neurons (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001038/draft
+  of dopamine neurons (Version 0.261209.0921) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.001038/0.261209.0921
 contributor:
 - affiliation:
   - identifier: https://ror.org/000e0be47
@@ -238,6 +238,7 @@ contributor:
   - dcite:DataCurator
   schemaKey: Person
 dateCreated: '2024-05-24T13:54:10.941834+00:00'
+datePublished: '2026-12-09T09:21:10.197596+00:00'
 description: Dopamine neurons are characterized by their response to unexpected rewards,
   but they also fire during movement and aversive stimuli. Dopamine neuron diversity
   has been observed based on molecular expression profiles; however, whether different
@@ -251,8 +252,9 @@ description: Dopamine neurons are characterized by their response to unexpected 
   establish a connection between functional and genetic dopamine neuron subtypes and
   demonstrate that molecular expression patterns can serve as a common framework to
   dissect dopaminergic functions.
+doi: 10.48324/dandi.001038/0.261209.0921
 ethicsApproval: []
-id: DANDI:001038/draft
+id: DANDI:001038/0.261209.0921
 identifier: DANDI:001038
 keywords:
 - Fiber photometry
@@ -263,12 +265,24 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/001038/versions/draft/assets/
+- https://dandiarchive.s3.amazonaws.com/dandisets/001038/0.261209.0921/assets.yaml
 name: Unique functional responses differentially map onto genetic subtypes of dopamine
   neurons
 protocol:
 - https://www.protocols.io/view/acute-striatal-or-midbrain-fiber-photometry-in-hea-4r3l27yj4g1y/v1
 - https://www.protocols.io/view/midbrain-viral-injections-for-striatal-fiber-photo-5qpvor8zxv4o/v1
+publishedBy:
+  endDate: '2026-12-09T09:21:10.197596+00:00'
+  id: urn:uuid:b5c00748-b204-4396-a36f-23f1101d4067
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-09T09:21:10.197596+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:a6d3bf7a-83a8-47cd-83c6-6cd80e5bee67
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource:
 - identifier: https://doi.org/10.1038/s41593-023-01401-9
   name: Unique functional responses differentially map onto genetic subtypes of dopamine
@@ -304,10 +318,59 @@ relatedResource:
   resourceType: dcite:Software
   schemaKey: Resource
   url: https://github.com/catalystneuro/dombeck-lab-to-nwb
+releaseNotes: "Re-converted from the source data with fixes for problems found by
+  a reproduction attempt of the paper. Details: https://github.com/catalystneuro/dombeck-lab-to-nwb/issues/50
+  and https://github.com/catalystneuro/dombeck-lab-to-nwb/pull/52                \
+  \                                                            \n                \
+  \                                                                              \
+  \                                                                              \
+  \                                                                              \
+  \                                                                  \n  Changes since
+  0.241111.1719:                                                                 \
+  \                                                                              \
+  \                                                                              \
+  \                                                                 \n           \
+  \                                                                              \
+  \                                                                              \
+  \                                                                              \
+  \                                                                       \n  - Fiber
+  coordinates are now (AP, ML, DV), as the column description says. The previous version
+  held (ML, AP, DV).                                                             \
+  \                                                                              \
+  \                                                              \n  - The Events
+  table has one Reward row per consumed reward, tagged long or short, and rest where
+  it applies. The previous version repeated rewards delivered at rest.           \
+  \                                                                              \
+  \                                                             \n  - The Events table
+  has new RewardAll rows for every reward delivery, consumed or not.             \
+  \                                                                              \
+  \                                                                              \
+  \                                                            \n  - The fiber table
+  has two new columns with exclusion criteria from the paper's code: running_time_in_s
+  and has_isosbestic_artifacts.                                                  \
+  \                                                                              \
+  \                                                      \n  - baseline_fluorescence
+  and normalized_fluorescence hold one value per fiber in every session.         \
+  \                                                                              \
+  \                                                                              \
+  \                                                       \n  - The descriptions of
+  the dF/F series, normalized_fluorescence and cross_correlation_with_acceleration
+  now state what the data hold.                                                  \
+  \                                                                              \
+  \                                                      \n  - The recordings in sub-Anxa-I765L,
+  sub-Anxa-I767L and sub-Calb-2246L are left-hemisphere sessions of mice that also
+  have a folder without the L. They moved to the folder of the mouse, so the dandiset
+  has 102 subjects instead of 105, and 14 file paths changed.                    \
+  \                                  \n                                          \
+  \                                                                              \
+  \                                                                              \
+  \                                                                              \
+  \                                        \n  The raw and binned photometry series
+  are unchanged."
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.7
 studyTarget: []
-url: https://dandiarchive.org/dandiset/001038/draft
-version: draft
+url: https://dandiarchive.org/dandiset/001038/0.261209.0921
+version: 0.261209.0921
 wasGeneratedBy: []
